@@ -1,0 +1,2 @@
+# moneying-thumbs
+thumbnail temp
